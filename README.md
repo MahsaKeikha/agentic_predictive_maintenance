@@ -1,3 +1,3 @@
 # F114 Predictive Maintenance
 
-Standalone multi agent system for equipment condition review, failure mode analysis, maintenance planning, evidence review, and human approved maintenance decisions.
+Standalone multi agent predictive maintenance system with separate agents, tools, skills, orchestration, safety, state, schemas, evaluation, tests, CI, and human approval gates.

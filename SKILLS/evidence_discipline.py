@@ -1,0 +1,1 @@
+def apply(x): return {"evidence_discipline":x}

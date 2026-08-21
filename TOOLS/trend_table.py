@@ -1,0 +1,1 @@
+def build(x): return [{"index":i,"value":v} for i,v in enumerate(x)]

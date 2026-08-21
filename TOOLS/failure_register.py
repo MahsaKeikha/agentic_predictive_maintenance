@@ -1,0 +1,1 @@
+def register(x): return [{"mode":v,"status":"candidate"} for v in x]

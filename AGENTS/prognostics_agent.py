@@ -1,0 +1,1 @@
+def run(c): return {"agent":"prognostics","trend":c.get("trend",{})}

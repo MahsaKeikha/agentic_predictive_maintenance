@@ -1,0 +1,1 @@
+def summarize(x): return {"count":len(x),"values":x}

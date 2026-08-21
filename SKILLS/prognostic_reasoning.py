@@ -1,0 +1,1 @@
+def apply(x): return {"prognostic_reasoning":x}

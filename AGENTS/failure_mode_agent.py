@@ -1,0 +1,1 @@
+def run(c): return {"agent":"failure_mode","failure_modes":c.get("failure_modes",[])}
